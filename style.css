@@ -1,0 +1,334 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* Typography */
+.section-title {
+    font-size: 64px;
+    font-weight: 300;
+    color: #BDBDBD;
+    margin-bottom: 40px;
+}
+
+/* Header */
+.navbar {
+    padding: 30px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+.navbar nav a {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+
+.navbar nav a.active {
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+    padding: 5px 0;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-title {
+    font-size: 64px;
+    font-weight: 300;
+    color: #BDBDBD;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.hero-title span {
+    font-weight: 900;
+    color: #333;
+}
+
+.hero-controls {
+    margin-top: 80px;
+}
+
+.arrow-btn {
+    background: #fff;
+    border: 1px solid #F2F2F2;
+    padding: 15px 20px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.pagination {
+    margin-top: 20px;
+    color: #BDBDBD;
+    font-size: 24px;
+}
+
+.hero-image {
+    flex: 2;
+    position: relative;
+}
+
+.hero-image img {
+    height: 600px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.view-project-btn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: #fff;
+    padding: 20px 40px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* About Section */
+.about {
+    padding: 100px 0;
+}
+
+.about-grid {
+    background-color: #FBFBFB;
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+}
+
+.about-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.img-stack-top {
+    display: flex;
+    gap: 20px;
+}
+
+.about-text {
+    flex: 1;
+    padding: 40px;
+}
+
+.about-text h2 {
+    font-size: 64px;
+    font-weight: 300;
+    color: #BDBDBD;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.read-more {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #fff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Focus Section */
+.focus {
+    padding: 60px 0;
+}
+
+.focus-grid {
+    display: flex;
+    gap: 60px;
+}
+
+.focus-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.focus-item .number {
+    font-size: 120px;
+    font-weight: 900;
+    color: #F2F2F2;
+}
+
+/* Projects Section */
+.projects {
+    padding: 60px 0;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.project-card.large {
+    grid-column: span 2;
+}
+
+.project-card.small {
+    grid-column: span 1.33; /* 為了模擬設計圖的比例 */
+}
+
+.overlay-card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.overlay h3 { font-size: 40px; margin-bottom: 10px; }
+
+.dark-btn {
+    display: inline-block;
+    background: #333;
+    color: #fff;
+    padding: 15px 40px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+.btn-right { text-align: right; }
+
+/* Contact Section */
+.contact {
+    padding: 100px 0;
+}
+
+.contact-wrapper {
+    display: flex;
+    gap: 30px;
+}
+
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    background: #F3F3F3;
+    border: none;
+    padding: 15px;
+    font-family: inherit;
+}
+
+.contact-form textarea { height: 150px; }
+
+.contact-image { flex: 1.5; }
+.contact-image img { height: 100%; object-fit: cover; }
+
+/* Footer */
+.footer {
+    background: #2C2C2C;
+    color: #fff;
+    padding: 60px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding-bottom: 60px;
+}
+
+.footer h4 { margin-bottom: 20px; font-weight: 700; font-size: 16px; }
+
+.footer ul li { margin-bottom: 10px; font-size: 14px; }
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar nav { display: none; } /* 手機版簡化，實務上會加漢堡選單 */
+    
+    .hero, .about-grid, .focus-grid, .contact-wrapper, .footer-grid {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+
+    .hero-title, .section-title, .about-text h2 {
+        font-size: 40px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card.large, .project-card.small {
+        grid-column: span 1;
+    }
+}
